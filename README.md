@@ -82,6 +82,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) standardizes how 
 | [Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | Secure local file operations |
 | [Screenpipe MCP](https://github.com/screenpipe/screenpipe) | Access screen recordings and transcripts |
 | [Browser](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) | Browser automation and context |
+| [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp) · [OSS](https://github.com/contextstream/mcp-server)) |
 
 ## Personal Knowledge Management
 
@@ -140,6 +141,7 @@ AI coding assistants that use project, codebase, and screen context.
 | [Continue](https://github.com/continuedev/continue) | Codebase context, custom context providers | ![GitHub stars](https://img.shields.io/github/stars/continuedev/continue) |
 | [Aider](https://github.com/Aider-AI/aider) | Git-aware AI pair programming | ![GitHub stars](https://img.shields.io/github/stars/Aider-AI/aider) |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant | ![GitHub stars](https://img.shields.io/github/stars/TabbyML/tabby) |
+| [ContextStream](https://contextstream.io) | Shared project context MCP for Cursor, Claude Code, Codex, Grok | ![GitHub stars](https://img.shields.io/github/stars/contextstream/mcp-server) |
 | [Cursor](https://cursor.com/) | Full codebase indexing | N/A (closed) |
 
 ## Research & Papers

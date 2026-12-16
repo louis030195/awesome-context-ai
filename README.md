@@ -127,6 +127,7 @@ Convert speech to searchable text.
 | [Moonshine](https://github.com/moonshine-ai/moonshine) | Fast on-device speech recognition for edge and real-time use | ![GitHub stars](https://img.shields.io/github/stars/moonshine-ai/moonshine) |
 | [speaches](https://github.com/speaches-ai/speaches) | OpenAI-compatible local STT/TTS server (formerly faster-whisper-server) | ![GitHub stars](https://img.shields.io/github/stars/speaches-ai/speaches) |
 | [Vosk](https://github.com/alphacep/vosk-api) | Offline speech recognition | ![GitHub stars](https://img.shields.io/github/stars/alphacep/vosk-api) |
+| [Dicta](https://actnow.dev/dicta) | Native macOS local-first voice notes & offline speech transcription with searchable context | N/A (closed) |
 
 ## Context for Coding
 

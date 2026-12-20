@@ -38,6 +38,7 @@ Tools that capture your digital activity for AI-powered recall and search.
 |------|-------------|
 | [Limitless](https://www.limitless.ai/) | Personalized AI from everything you've seen, said, or heard. Formerly Rewind.ai; acquired by Meta (Dec 2025), with the Rewind desktop app being wound down |
 | [Microsoft Recall](https://support.microsoft.com/en-us/windows/retrace-your-steps-with-recall-aa03f8a0-a78b-4b3e-b0a1-2eb8ac48701c) | Windows feature that takes periodic snapshots for AI-powered search |
+| [ReMynd](https://remyndai.com/) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support |
 
 ## Memory & Context Systems
 
